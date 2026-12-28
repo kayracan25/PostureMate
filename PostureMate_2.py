@@ -60,7 +60,6 @@ for isim, pipeline in modeller.items():
         en_iyi_model = pipeline
 
 print(f"Seçilen en iyi model: {en_iyi_isim} (Doğruluk: %{en_iyi_skor * 100:.2f})")
-
 # Modeli diske kaydet (3. günde canlı kamera sisteminde kullanılacak)
 MODEL_DOSYASI = "durus_modeli.pkl"
 joblib.dump(en_iyi_model, MODEL_DOSYASI)
