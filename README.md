@@ -1,4 +1,4 @@
-# POSTURMATE (Gerçek Zamanlı Duruş Bozukluğu Tespit Sistemi)
+# POSTUREMATE (Gerçek Zamanlı Duruş Bozukluğu Tespit Sistemi)
 
 ![Proje Tanıtımı](images/proje_tanitim.jpg.webp)
 
