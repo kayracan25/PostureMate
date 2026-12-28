@@ -29,6 +29,24 @@ Bilgisayar başında uzun süre çalışan öğrencilerin ve masa başı çalı�
 2. `%80 eğitim / %20 test` ayrımında Logistic Regression ve Random Forest modellerinin ikisi de test setinde `%100` doğruluk verdiği için `durus_modeli.pkl` olarak Logistic Regression kaydedilmiştir. *(Veri tek kişiyle toplandığı için test ayrışması yüksek çıkmıştır; farklı kişilerden veri eklendikçe genelleme artacaktır.)*
 3. Canlı testlerde sadece kafayı eğince yanlış uyarı vermemesi için karar eşiği `%50` yerine **`%55`** olarak ayarlanmıştır.
 
+## Veri Seti Özeti (`durus_verisi.csv`)
+
+| Sınıf | Etiket | Toplam Örnek | Eğitim (%80) | Test (%20) |
+| :--- | :---: | :---: | :---: | :---: |
+| Dik Duruş | `0` | 144 | 115 | 29 |
+| Kambur Duruş | `1` | 130 | 104 | 26 |
+| **Toplam** | — | **274** | **219** | **55** |
+
+## Model Karşılaştırması
+
+| Model | Eğitim/Test Ölçekleme | Test Doğruluğu | Durum |
+| :--- | :---: | :---: | :--- |
+| **Logistic Regression** | `StandardScaler` | %100.00 | **Seçilen Model** (`durus_modeli.pkl`) |
+| **Random Forest** | `StandardScaler` | %100.00 | Karşılaştırma için eğitildi |
+
+> **Not:** Canlı testlerde yalnızca kafayı aşağı eğmenin hatalı uyarı üretmesini azaltmak için `predict_proba` karar eşiği `%50` yerine **`%55`** olarak ayarlanmıştır.
+
+
 ## Kurulum ve Çalıştırma
 Windows'ta Python 3.10 ile test edilmiştir. Gerekli kütüphaneler:
 
