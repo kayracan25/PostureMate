@@ -94,7 +94,6 @@ def modern_arayuz_ciz(frame, durum, guven, kambur_suresi, toplam_dik_sn, toplam_
         cv2.putText(frame, "UYARI: DIK OTURUN!", (w // 2 - 118, 113),
                     cv2.FONT_HERSHEY_SIMPLEX, 0.63, beyaz, 2, cv2.LINE_AA)
 
-    
     # Alt şerit sayaçları
     cv2.putText(frame, f"DIK: {toplam_dik_sn:.0f}s", (18, h - 16),
                 cv2.FONT_HERSHEY_SIMPLEX, 0.56, yesil, 2, cv2.LINE_AA)
