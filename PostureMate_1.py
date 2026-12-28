@@ -176,6 +176,7 @@ with mp_pose.Pose(
                 if lm.visibility > 0.5:
                     cv2.circle(frame, (int(lm.x * w), int(lm.y * h)), 6, (0, 255, 0), -1)
 
+       
         # Bilgilendirme yazıları(kullanıcıyı yönlendirmemiz için gerekli)
         cv2.putText(frame, f"Dik (d): {dik_sayac} | Kambur (k): {kambur_sayac}", (10, 30),
                     cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 255, 255), 2)
