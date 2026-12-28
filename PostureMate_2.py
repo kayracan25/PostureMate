@@ -65,6 +65,7 @@ MODEL_DOSYASI = "durus_modeli.pkl"
 joblib.dump(en_iyi_model, MODEL_DOSYASI)
 print(f"Model başarıyla kaydedildi: {MODEL_DOSYASI}")
 
+
 # Kaydedilen modeli geri yükleyip rastgele birkaç test örneğiyle doğrula
 yuklenen_model = joblib.load(MODEL_DOSYASI)
 ornek_tahminler = yuklenen_model.predict(X_test.head(5))
