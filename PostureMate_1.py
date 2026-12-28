@@ -92,7 +92,6 @@ import csv
 import os
 
 CSV_DOSYASI = "durus_verisi.csv"
-
 # Eğer CSV dosyası yoksa başlık satırını oluşturucaz
 if not os.path.exists(CSV_DOSYASI):
     with open(CSV_DOSYASI, mode="w", newline="", encoding="utf-8") as f:
