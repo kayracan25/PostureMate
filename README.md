@@ -1,5 +1,7 @@
 # Gerçek Zamanlı Duruş Bozukluğu Tespit Sistemi
 
+![Proje Tanıtımı](images/proje_tanitim.jpg)
+
 **Ders:** Dijital Görüntü Çözümleme (Final Projesi)  
 **Üniversite / Bölüm:** Mehmet Akif Ersoy Üniversitesi — Bilişim Sistemleri ve Teknolojileri  
 **Sınıf:** BST 4/A  
@@ -19,6 +21,8 @@ Bilgisayar başında uzun süre çalışan öğrencilerin ve masa başı çalı�
 * **`2_model_egitimi.ipynb` (2. Aşama):** `durus_verisi.csv` verisiyle Logistic Regression ve Random Forest modellerini eğitip karşılaştırır ve en iyi modeli kaydeder.
 * **`durus_modeli.pkl` (2. Aşama):** Eğitilmiş `StandardScaler + LogisticRegression` modeli.
 * **`3_gercek_zamanli_tespit.ipynb` (3. Gün):** Eğitilen modeli canlı kamerada çalıştırır, 5 saniye kambur durulunca kırmızı çerçeve ve sesli uyarı verir; çıkışta toplam süreleri yazdırır.
+
+![Sistem Mimarisi](images/sistem_mimarisi.jpg)
 
 ## Nasıl Çalışır?
 1. Sabit piksel eşikleri boy ve kamera mesafesine göre bozulacağı için burun, kulak ve omuz koordinatları **iki omuz arası mesafeye bölünerek** normalize edilmiştir.
