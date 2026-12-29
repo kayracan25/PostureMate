@@ -10,7 +10,7 @@
 **Teslim Tarihi:** 22 Aralık 2026  
 
 ---
-![Canlı Demo](images/demo.gif)
+![Canlı Demo](images/PostureMate.gif)
 
 ## Projenin Amacı
 Bilgisayar başında uzun süre çalışan öğrencilerin ve masa başı çalışanlarının(yazılımcı vb.) yaşadığı öne eğilme/kamburlaşma sorununu webcam üzerinden gerçek zamanlı tespit etmek ve kişi 5 saniye boyunca hatalı duruşta kaldığında görsel ve sesli uyarı vermektir.
